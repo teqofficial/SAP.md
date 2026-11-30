@@ -30,6 +30,7 @@ For example, a company modernising its ERP environment might first evaluate its 
 
 2. **SAP Cloud ALM for Implementation:**
 This area covers how implementation teams plan activities, assign responsibilities, track progress, document requirements and coordinate tasks. Key concepts include:
+
 •	Project planning and implementation management
 
 •	Task assignment and progress monitoring
@@ -48,6 +49,7 @@ Picture a new SAP solution rolling out across several departments. The project m
 
 3. **SAP Cloud ALM for Operations:**
 A go-live does not end the work. Organisations still need to monitor their solutions and keep service quality up. SAP Cloud ALM for Operations gives visibility into system performance, service availability and potential problems. Learn these areas:
+
 •	Application and system monitoring
 
 •	Business service monitoring
@@ -66,6 +68,7 @@ If an important business service is suddenly disrupted, the operations team has 
 
 4. **Testing and quality management:**
 Testing confirms that an implemented solution meets business requirements. Finding defects before deployment lowers the risk of problems after go-live. Understand how test planning, test execution, defect handling and release readiness relate to each other. Relevant concepts:
+
 •	Manual and automated testing
 
 •	Test case preparation
@@ -88,6 +91,7 @@ A typical case: an organisation has many custom developments in its current SAP 
 
 6. **Moving from SAP Solution Manager to SAP Cloud ALM:**
 Many organisations have to plan how their existing lifecycle management processes will move to SAP Cloud ALM. Learn what SAP Solution Manager does, what SAP Cloud ALM offers, and what a transition involves:
+
 •	The differences between the two solutions
 
 •	Evaluating existing processes and requirements
@@ -116,6 +120,7 @@ A good plan combines official resources, conceptual understanding, hands-on expl
 3.	**Explore SAP Cloud ALM if you can**: Look at how implementation tasks are assigned, how progress is monitored, and how testing and operations connect. Hands-on time makes the theory concrete.
 
 4.	**Practise business scenarios**: Rehearse how you would handle realistic situations:
+   
 o	Organising implementation work when several teams are involved
 
 o	Responding when project tasks fall behind schedule
