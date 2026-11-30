@@ -23,12 +23,12 @@ According to SAP's current certification information:
 
 The assessment presents situations from a solution transformation consultant's work and asks candidates to respond to them, in place of a purely multiple-choice test. SAP also offers an AI-powered scenario-based assessment tool for getting familiar with the format. Formats and language options may vary, and requirements can change, so check the official SAP certification page before you schedule an attempt.
 ## Core Topics To Study
-1. **Business transformation and the integrated toolchain**
+1. **Business transformation and the integrated toolchain:**
 Business transformation changes business processes, technology environments and organisational practices to reach defined outcomes. SAP supports it with an integrated toolchain covering transformation planning, process analysis, implementation and ongoing operations.
 You should understand the purpose of the toolchain, what each SAP solution contributes, how business requirements relate to technical implementation, how organisations move from planning to execution, and why business and IT need to collaborate.
 For example, a company modernising its ERP environment might first evaluate its existing processes, then identify improvements, define a roadmap and organise implementation. A consultant needs to know which tool supports each of those stages.
 
-2. **SAP Cloud ALM for Implementation**
+2. **SAP Cloud ALM for Implementation:**
 This area covers how implementation teams plan activities, assign responsibilities, track progress, document requirements and coordinate tasks. Key concepts include:
 •	Project planning and implementation management
 
@@ -46,7 +46,7 @@ This area covers how implementation teams plan activities, assign responsibiliti
 
 Picture a new SAP solution rolling out across several departments. The project manager has to coordinate consultants, business representatives, technical specialists and testers, and SAP Cloud ALM gives them a shared place to organise and monitor that work. You should also know how implementation content and the SAP Activate methodology give delivery a structure.
 
-3. **SAP Cloud ALM for Operations**
+3. **SAP Cloud ALM for Operations:**
 A go-live does not end the work. Organisations still need to monitor their solutions and keep service quality up. SAP Cloud ALM for Operations gives visibility into system performance, service availability and potential problems. Learn these areas:
 •	Application and system monitoring
 
@@ -64,7 +64,7 @@ A go-live does not end the work. Organisations still need to monitor their solut
 
 If an important business service is suddenly disrupted, the operations team has to find the cause, understand the impact and coordinate a response. Be ready to explain how monitoring makes that faster and clearer.
 
-4. **Testing and quality management**
+4. **Testing and quality management:**
 Testing confirms that an implemented solution meets business requirements. Finding defects before deployment lowers the risk of problems after go-live. Understand how test planning, test execution, defect handling and release readiness relate to each other. Relevant concepts:
 •	Manual and automated testing
 
@@ -82,11 +82,11 @@ Testing confirms that an implemented solution meets business requirements. Findi
 
 Tricentis Test Automation for SAP is part of the wider transformation toolchain. Before deploying a new business process, for instance, a team may need to check that it works across several system components, and the consultant should know how that testing builds confidence in the project.
 
-5. **RISE with SAP and Clean Core**
+5. **RISE with SAP and Clean Core:**
 RISE with SAP supports organisations on their cloud transformation journey. Clean Core aims to keep the SAP environment manageable and easy to upgrade by limiting modifications to the standard system. Know the purpose of Clean Core, why standard SAP capabilities matter, what clean extensibility and integration mean, how transformation relates to cloud adoption, and how SAP Cloud ALM contributes to implementation and operations.
 A typical case: an organisation has many custom developments in its current SAP environment. During transformation, the consultant helps the team decide which customisations are still needed and which requirements standard functionality can meet. That keeps the system easier to maintain and less complex.
 
-6. **Moving from SAP Solution Manager to SAP Cloud ALM**
+6. **Moving from SAP Solution Manager to SAP Cloud ALM:**
 Many organisations have to plan how their existing lifecycle management processes will move to SAP Cloud ALM. Learn what SAP Solution Manager does, what SAP Cloud ALM offers, and what a transition involves:
 •	The differences between the two solutions
 
