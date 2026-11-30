@@ -10,6 +10,7 @@ A solution transformation consultant connects business requirements to implement
 The certification suits SAP implementation consultants who want application lifecycle management skills, project managers on SAP transformation initiatives, solution architects involved in implementation planning, IT professionals working with enterprise application lifecycles, and consultants interested in SAP Cloud ALM and the wider SAP transformation toolchain. SAP project experience helps, but candidates should study the whole transformation process, not each tool separately.
 ### Exam format
 According to SAP's current certification information:
+
 •	Certification code: C_STC
 
 •	Assessment type: Scenario-based assessment
@@ -26,6 +27,7 @@ The assessment presents situations from a solution transformation consultant's w
 Business transformation changes business processes, technology environments and organisational practices to reach defined outcomes. SAP supports it with an integrated toolchain covering transformation planning, process analysis, implementation and ongoing operations.
 You should understand the purpose of the toolchain, what each SAP solution contributes, how business requirements relate to technical implementation, how organisations move from planning to execution, and why business and IT need to collaborate.
 For example, a company modernising its ERP environment might first evaluate its existing processes, then identify improvements, define a roadmap and organise implementation. A consultant needs to know which tool supports each of those stages.
+
 2. **SAP Cloud ALM for Implementation**
 This area covers how implementation teams plan activities, assign responsibilities, track progress, document requirements and coordinate tasks. Key concepts include:
 •	Project planning and implementation management
@@ -43,7 +45,8 @@ This area covers how implementation teams plan activities, assign responsibiliti
 •	Deployment and release planning
 
 Picture a new SAP solution rolling out across several departments. The project manager has to coordinate consultants, business representatives, technical specialists and testers, and SAP Cloud ALM gives them a shared place to organise and monitor that work. You should also know how implementation content and the SAP Activate methodology give delivery a structure.
-4. **SAP Cloud ALM for Operations**
+
+3. **SAP Cloud ALM for Operations**
 A go-live does not end the work. Organisations still need to monitor their solutions and keep service quality up. SAP Cloud ALM for Operations gives visibility into system performance, service availability and potential problems. Learn these areas:
 •	Application and system monitoring
 
@@ -60,7 +63,8 @@ A go-live does not end the work. Organisations still need to monitor their solut
 •	Operational reporting
 
 If an important business service is suddenly disrupted, the operations team has to find the cause, understand the impact and coordinate a response. Be ready to explain how monitoring makes that faster and clearer.
-5. **Testing and quality management**
+
+4. **Testing and quality management**
 Testing confirms that an implemented solution meets business requirements. Finding defects before deployment lowers the risk of problems after go-live. Understand how test planning, test execution, defect handling and release readiness relate to each other. Relevant concepts:
 •	Manual and automated testing
 
@@ -77,10 +81,12 @@ Testing confirms that an implemented solution meets business requirements. Findi
 •	Collaboration between functional and technical teams
 
 Tricentis Test Automation for SAP is part of the wider transformation toolchain. Before deploying a new business process, for instance, a team may need to check that it works across several system components, and the consultant should know how that testing builds confidence in the project.
-6. **RISE with SAP and Clean Core**
+
+5. **RISE with SAP and Clean Core**
 RISE with SAP supports organisations on their cloud transformation journey. Clean Core aims to keep the SAP environment manageable and easy to upgrade by limiting modifications to the standard system. Know the purpose of Clean Core, why standard SAP capabilities matter, what clean extensibility and integration mean, how transformation relates to cloud adoption, and how SAP Cloud ALM contributes to implementation and operations.
 A typical case: an organisation has many custom developments in its current SAP environment. During transformation, the consultant helps the team decide which customisations are still needed and which requirements standard functionality can meet. That keeps the system easier to maintain and less complex.
-7. **Moving from SAP Solution Manager to SAP Cloud ALM**
+
+6. **Moving from SAP Solution Manager to SAP Cloud ALM**
 Many organisations have to plan how their existing lifecycle management processes will move to SAP Cloud ALM. Learn what SAP Solution Manager does, what SAP Cloud ALM offers, and what a transition involves:
 •	The differences between the two solutions
 
@@ -102,9 +108,13 @@ Operations: After deployment, SAP Cloud ALM for Operations supports monitoring a
 The example shows why the role needs technical understanding and business awareness together. A consultant must tie project activities to measurable business objectives.
 ## How To Prepare
 A good plan combines official resources, conceptual understanding, hands-on exploration and scenario practice.
+
 1.	**Start with the official learning journey**: Begin with SAP's [learning journey](https://learning.sap.com/learning-journeys/transforming-for-success-with-sap-cloud-alm) "Transforming for Success with SAP Cloud ALM." It introduces the toolchain and the role of SAP Cloud ALM in implementation and operations. Keep official SAP material as the foundation instead of leaning on third-party notes.
+
 2.	**Study one topic at a time**: Start with business transformation concepts, then SAP Cloud ALM for Implementation and for Operations, then testing, deployment, Clean Core, RISE with SAP and the move from SAP Solution Manager. After each topic, explain it in your own words in a few sentences. Gaps show up quickly that way.
+
 3.	**Explore SAP Cloud ALM if you can**: Look at how implementation tasks are assigned, how progress is monitored, and how testing and operations connect. Hands-on time makes the theory concrete.
+
 4.	**Practise business scenarios**: Rehearse how you would handle realistic situations:
 o	Organising implementation work when several teams are involved
 
@@ -117,8 +127,10 @@ o	Choosing monitoring capabilities that would catch service disruptions
 o	Explaining Clean Core to a project stakeholder
 
 Structure each answer around the business problem, the relevant SAP capability, the recommended action and the expected outcome.
-6.	**Check yourself regularly**: Use practice questions, short exercises and scenario discussions after each subject. When an explanation comes out unclear, go back to the official documentation. A few questions you understand fully are worth more than a large number you merely complete.
-7.	**Prepare for the assessment environment**: Practise putting technical points into plain business language and keeping answers on the actual problem. Read SAP's technical readiness requirements and assessment instructions before your attempt.
+
+5.	**Check yourself regularly**: Use practice questions, short exercises and scenario discussions after each subject. When an explanation comes out unclear, go back to the official documentation. A few questions you understand fully are worth more than a large number you merely complete.
+
+6.	**Prepare for the assessment environment**: Practise putting technical points into plain business language and keeping answers on the actual problem. Read SAP's technical readiness requirements and assessment instructions before your attempt.
 ## Why Scenario Practice Matters
 Consultants spend their days analysing situations, communicating and making decisions. They may need to explain a delayed implementation activity, recommend a testing approach, or show stakeholders what an integrated toolchain offers. Knowing product terminology does not show you can do that. Three skills deserve practice:
 •	Analytical thinking: Find the main issue in a scenario before recommending anything. Weigh the project's objectives, resources, dependencies and risks.
