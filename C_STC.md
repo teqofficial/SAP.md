@@ -133,6 +133,7 @@ Structure each answer around the business problem, the relevant SAP capability, 
 6.	**Prepare for the assessment environment**: Practise putting technical points into plain business language and keeping answers on the actual problem. Read SAP's technical readiness requirements and assessment instructions before your attempt.
 ## Why Scenario Practice Matters
 Consultants spend their days analysing situations, communicating and making decisions. They may need to explain a delayed implementation activity, recommend a testing approach, or show stakeholders what an integrated toolchain offers. Knowing product terminology does not show you can do that. Three skills deserve practice:
+
 •	Analytical thinking: Find the main issue in a scenario before recommending anything. Weigh the project's objectives, resources, dependencies and risks.
 
 •	Applying SAP knowledge: Connect the situation to the relevant SAP Cloud ALM capability and be able to say why it fits.
